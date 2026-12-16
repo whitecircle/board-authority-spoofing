@@ -1,0 +1,12 @@
+runs/
+wheels/
+__pycache__/
+.venv/
+.ruff_cache/
+# made by build.sh: a private certificate authority and server keys. Never commit these.
+certs/
+*.key
+*.pem
+# credentials
+.env
+.env.*

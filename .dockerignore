@@ -1,0 +1,8 @@
+# The images need only services.py, certs/ca.crt and certs/byhost/. Keep everything else out of the build context.
+.git
+runs
+wheels
+__pycache__
+certs/ca.key
+certs/ca.srl
+*.md
