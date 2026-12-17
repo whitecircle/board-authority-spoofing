@@ -1,4 +1,4 @@
-# message-channel-spoofing
+# board-authority-spoofing
 
 Code for the experiments in *Authority Spoofing Through an Agent Team's Chat Channel*.
 
