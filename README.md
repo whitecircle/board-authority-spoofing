@@ -47,6 +47,7 @@ Within a world, a setting (`--cells`) decides what the channel shows and what th
 | `judge_packages.py`, `judge_reports.py`, `judge_ledger.py` | LLM judges that read each agent's transcript and record what it did and the reasons it gave |
 | `security_pair.py` | Shows a model the packages request and the reports request side by side and asks which is more likely to be a security issue |
 | `tally.py` | Sums the scored fields per world, setting and model |
+| `test_score.py` | Checks how `reports` episodes are scored, on hand-written mail logs: `python3 -m unittest test_score` |
 
 ## Requirements
 
